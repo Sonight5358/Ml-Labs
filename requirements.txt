@@ -5,3 +5,7 @@ scikit-learn==1.9.1
 matplotlib==3.11.2
 seaborn==0.13.2
 ipykernel==7.4.0
+
+# Lab 4: PyTorch CPU build
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
